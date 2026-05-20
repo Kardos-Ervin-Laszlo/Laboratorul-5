@@ -1,3 +1,4 @@
+<img width="1600" height="856" alt="Lab 5 " src="https://github.com/user-attachments/assets/ded1188d-5b24-429a-a0ac-c7fc183fe7af" />
 # Lab5BouncySquareTextures
 
 ## Ce face aplicatia
