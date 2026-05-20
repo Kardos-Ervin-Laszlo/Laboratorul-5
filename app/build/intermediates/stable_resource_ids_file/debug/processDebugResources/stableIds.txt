@@ -1,0 +1,2 @@
+cg.bouncysquare:style/AppTheme = 0x7f020000
+cg.bouncysquare:drawable/hedly = 0x7f010000
